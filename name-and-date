@@ -1,2 +1,5 @@
-echo Rohit
+#!/bin/bash
+echo "Name: Rohit H"
+echo "Roll no:  48"
+echo "Class: EV4"
 date
