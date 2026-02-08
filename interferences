@@ -1,0 +1,56 @@
+mkdir - creates a new directory
+cd - change directory
+mkdir ev48 - created a new directory with my roll number
+cd ev48 - navigating to that
+
+cd -                  : navigating to the previous directory                                              /home/rohit/ev4
+cd -                  : toggles back                                                                      /home/rohit/ev4/48
+cd .                  : No change                                                                         /home/rohit/ev4/48
+cd ..                 : Moves one folder up in directory                                                  /home/rohit/ev4
+cd ~                  : Moves to the home directory                                                       /home/rohit
+cd /                  : Moves to the root directory                                                       /
+ls -l                 : Shows Files and Folders in current directory with detailed information            /
+cd media              : change directory to "Media"                                                       /media
+cd                    : change directory                                                                  /home/rohit
+pwd                   : present working directory                                                         /home/rohit
+cd media              : ERROR                                          
+cd /media             : takes us to the system's /media directory                                         /media
+ls -l                 : lists media contents                                                              /media
+ls -al                : Lists all files                                                                   /media
+cd ~/ev4/48           : Go to folder 48 inside folder ev4, which is inside my home directory.             
+mkdir emptydummy      : make a directory named "emptydummy"                                               /home/rohit/ev4/48
+mkdir dummy           : make a directory named "dummy'                                                    /home/rohit/ev4/48
+cd dummy              : change directory to "dummy"                                                       /home/rohit/ev4/48/dummy
+touch file1           : creates an empty file "file1"                                                     /home/rohit/ev4/48/dummy
+touch file2           : creates an empty file "file2"                                                     /home/rohit/ev4/48/dummy
+rm -i file2           : deleted file2 after confirmation                                                  /home/rohit/ev4/48/dummy
+cd ..                 : Moves up one level                                                                /home/rohit/ev4/48
+rm emptydummy         : Error
+rmdir emptydummy      : remove empty directory                                                            /home/rohit/ev4/48
+rmdir dummy           : Error
+rm -r dummy           : Removed "dummy" directory recursively                                             /home/rohit/ev4/48
+cat > file1.txt       : Created file with text 'My first line'
+cat > file2.txt       : Created file with text 'Hello Second line'
+cat > file3.txt       : Created file with text 'Hello line'
+cat file1.txt file2.txt > file_combined.txt : Combined file1 and file2 into new file.
+cat file_combined.txt                       : Displayed combined content
+cat file3.txt >> file_combined.txt          : Appended file3 to the combined file
+cat file_combined.txt                       : Displayed total content (File1 + File2 + File3)
+grep -i hello file*                         : Listed lines containing "hello" from all files
+cp file1.txt ~/ev4                          : Copied file to the parent folder.
+mv file_combined.txt combined               : Renamed file to 'combined'.
+chmod u+x file.sh           : Added execute permission for the user.
+chmod g-w file.txt          : Removed write permission for the group.
+chmod a+r file.txt          : Added read permission for all users.
+chmod u=rwx,g=rx,o=r myfile : Set exact permissions: User - read/write/execute, Group - read/execute, Other - read only.
+sudo useradd alice          : Created a new user named 'alice'
+sudo passwd alice           : Set a login password for the new user 'alice'
+sudo userdel alice          : Deleted the user 'alice' from0 system.
+write alice                 : Initiated a real time message to user 'alice'
+
+
+
+
+
+
+chmod u=rwx,g=rx,o=r myfile : Set exact permissions: Owner gets read/write/execute, Group gets read/execute, Others get read only.
